@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "object": "MarketDigest",
+  "trade_date": "2026-12-23",
+  "market": "us",
+  "markets": [
+    "us"
+  ],
+  "detail_url": "",
+  "generated_at": "2026-12-24T12:02:40.383644+00:00",
+  "strategy_display_names": {
+    "balanced_alpha": "均衡多因子",
+    "blue_chip_income": "蓝筹收益质量",
+    "capital_heat": "资金热度",
+    "dual_low": "双低选股",
+    "global_value": "全球低估值",
+    "low_volatility_quality": "低波质量",
+    "momentum_quality": "趋势质量",
+    "oversold_reversal": "超跌反转",
+    "quality_value": "稳健价值",
+    "shrink_pullback": "缩量回踩",
+    "us_momentum_quality": "美股趋势质量",
+    "volume_breakout": "放量突破"
+  },
+  "market_sections": [
+    {
+      "market": "us",
+      "market_name": "美股",
+      "benchmark": "S&P 500 (SPY)",
+      "trade_date": "2026-12-23",
+      "strategy_count": 2,
+      "strategies": [
+        {
+          "run_id": "3283b9e6ac6a",
+          "strategy": "global_value",
+          "display_name": "全球低估值",
+          "market": "us",
+          "track": "rules",
+          "llm_ranked": false,
+          "llm_market_view": "",
+          "created_at": "2026-12-24T12:02:35.802664+00:00",
+          "pick_count": 5,
+          "degradation": [],
+          "picks": [
+            {
+              "rank": 1,
+              "code": "FIS",
+              "name": "Fidelity National Information Services, Inc.",
+              "industry": "Technology",
+              "price": 24.6,
+              "pe_ratio": 3.6,
+              "pb_ratio": 0.78,
+              "market_cap_yi": 126.8,
+              "final_score": 79.0,
+              "screen_score": 76.6,
+              "change_pct": 0.2,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "估值+流动性因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 2,
+              "code": "CTVA",
+              "name": "Corteva, Inc.",
+              "industry": "Basic Materials",
+              "price": 7.67,
+              "pe_ratio": 6.0,
+              "pb_ratio": 0.5,
+              "market_cap_yi": 51.2,
+              "final_score": 78.62,
+              "screen_score": 76.22,
+              "change_pct": 0.79,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+估值因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 3,
+              "code": "PBF",
+              "name": "PBF Energy Inc.",
+              "industry": "Energy",
+              "price": 61.83,
+              "pe_ratio": 2.7,
+              "pb_ratio": 0.94,
+              "market_cap_yi": 75.0,
+              "final_score": 77.48,
+              "screen_score": 75.08,
+              "change_pct": -0.47,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+估值因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 4,
+              "code": "BBD",
+              "name": "Banco Bradesco S.A.",
+              "industry": "Financial Services",
+              "price": 2.5,
+              "pe_ratio": 5.6,
+              "pb_ratio": 0.68,
+              "market_cap_yi": 279.1,
+              "final_score": 77.2,
+              "screen_score": 74.8,
+              "change_pct": 0.81,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "市值规模+估值因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 5,
+              "code": "PBR-A",
+              "name": "Petróleo Brasileiro S.A. - Petrobras",
+              "industry": "Energy",
+              "price": 14.52,
+              "pe_ratio": 3.5,
+              "pb_ratio": 0.93,
+              "market_cap_yi": 994.1,
+              "final_score": 76.28,
+              "screen_score": 73.88,
+              "change_pct": 1.05,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "市值规模+估值因子靠前",
+              "announcement_risk_flags": []
+            }
+          ]
+        },
+        {
+          "run_id": "0d2fdb03ad1f",
+          "strategy": "us_momentum_quality",
+          "display_name": "美股趋势质量",
+          "market": "us",
+          "track": "rules",
+          "llm_ranked": false,
+          "llm_market_view": "",
+          "created_at": "2026-12-24T12:02:35.830565+00:00",
+          "pick_count": 5,
+          "degradation": [],
+          "picks": [
+            {
+              "rank": 1,
+              "code": "TECK",
+              "name": "Teck Resources Limited",
+              "industry": "Basic Materials",
+              "price": 48.67,
+              "pe_ratio": 8.7,
+              "pb_ratio": 1.15,
+              "market_cap_yi": 238.9,
+              "final_score": 77.52,
+              "screen_score": 75.12,
+              "change_pct": 3.03,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "活跃度+估值因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 2,
+              "code": "HPE",
+              "name": "Hewlett Packard Enterprise Company",
+              "industry": "Technology",
+              "price": 49.95,
+              "pe_ratio": 16.3,
+              "pb_ratio": 2.39,
+              "market_cap_yi": 656.1,
+              "final_score": 76.31,
+              "screen_score": 76.31,
+              "change_pct": 2.93,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+市值规模因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 3,
+              "code": "AFRM",
+              "name": "Affirm Holdings, Inc.",
+              "industry": "Financial Services",
+              "price": 68.99,
+              "pe_ratio": 12.0,
+              "pb_ratio": 4.07,
+              "market_cap_yi": 233.9,
+              "final_score": 74.6,
+              "screen_score": 74.6,
+              "change_pct": 3.53,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+活跃度因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 4,
+              "code": "DELL",
+              "name": "Dell Technologies Inc.",
+              "industry": "Technology",
+              "price": 360.77,
+              "pe_ratio": 15.0,
+              "pb_ratio": null,
+              "market_cap_yi": 2249.5,
+              "final_score": 74.6,
+              "screen_score": 74.6,
+              "change_pct": 3.46,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+市值规模因子靠前",
+              "announcement_risk_flags": []
+            },
+            {
+              "rank": 5,
+              "code": "ECHO",
+              "name": "EchoStar Corporation",
+              "industry": "Communication Services",
+              "price": 103.05,
+              "pe_ratio": 3.7,
+              "pb_ratio": 1.77,
+              "market_cap_yi": 299.9,
+              "final_score": 74.48,
+              "screen_score": 72.08,
+              "change_pct": 2.56,
+              "risk_level": "low",
+              "risk_flags": [],
+              "ranking_reason": "流动性+活跃度因子靠前",
+              "announcement_risk_flags": []
+            }
+          ]
+        }
+      ],
+      "top_picks": [
+        {
+          "code": "FIS",
+          "name": "Fidelity National Information Services, Inc.",
+          "industry": "Technology",
+          "strategy_count": 1,
+          "strategies": [
+            "global_value"
+          ],
+          "strategy_display_names": [
+            "全球低估值"
+          ],
+          "avg_final_score": 79.0,
+          "price": 24.6,
+          "pe_ratio": 3.6,
+          "pb_ratio": 0.78,
+          "change_pct": 0.2,
+          "ranking_reason": "估值+流动性因子靠前"
+        },
+        {
+          "code": "CTVA",
+          "name": "Corteva, Inc.",
+          "industry": "Basic Materials",
+          "strategy_count": 1,
+          "strategies": [
+            "global_value"
+          ],
+          "strategy_display_names": [
+            "全球低估值"
+          ],
+          "avg_final_score": 78.62,
+          "price": 7.67,
+          "pe_ratio": 6.0,
+          "pb_ratio": 0.5,
+          "change_pct": 0.79,
+          "ranking_reason": "流动性+估值因子靠前"
+        },
+        {
+          "code": "TECK",
+          "name": "Teck Resources Limited",
+          "industry": "Basic Materials",
+          "strategy_count": 1,
+          "strategies": [
+            "us_momentum_quality"
+          ],
+          "strategy_display_names": [
+            "美股趋势质量"
+          ],
+          "avg_final_score": 77.52,
+          "price": 48.67,
+          "pe_ratio": 8.7,
+          "pb_ratio": 1.15,
+          "change_pct": 3.03,
+          "ranking_reason": "活跃度+估值因子靠前"
+        },
+        {
+          "code": "PBF",
+          "name": "PBF Energy Inc.",
+          "industry": "Energy",
+          "strategy_count": 1,
+          "strategies": [
+            "global_value"
+          ],
+          "strategy_display_names": [
+            "全球低估值"
+          ],
+          "avg_final_score": 77.48,
+          "price": 61.83,
+          "pe_ratio": 2.7,
+          "pb_ratio": 0.94,
+          "change_pct": -0.47,
+          "ranking_reason": "流动性+估值因子靠前"
+        },
+        {
+          "code": "BBD",
+          "name": "Banco Bradesco S.A.",
+          "industry": "Financial Services",
+          "strategy_count": 1,
+          "strategies": [
+            "global_value"
+          ],
+          "strategy_display_names": [
+            "全球低估值"
+          ],
+          "avg_final_score": 77.2,
+          "price": 2.5,
+          "pe_ratio": 5.6,
+          "pb_ratio": 0.68,
+          "change_pct": 0.81,
+          "ranking_reason": "市值规模+估值因子靠前"
+        },
+        {
+          "code": "HPE",
+          "name": "Hewlett Packard Enterprise Company",
+          "industry": "Technology",
+          "strategy_count": 1,
+          "strategies": [
+            "us_momentum_quality"
+          ],
+          "strategy_display_names": [
+            "美股趋势质量"
+          ],
+          "avg_final_score": 76.31,
+          "price": 49.95,
+          "pe_ratio": 16.3,
+          "pb_ratio": 2.39,
+          "change_pct": 2.93,
+          "ranking_reason": "流动性+市值规模因子靠前"
+        }
+      ]
+    }
+  ],
+  "market_news": {
+    "items": [],
+    "sources": [],
+    "errors": []
+  },
+  "degradation": [],
+  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-23)｜美股**\n- **美股**（2 组策略 · 2026-12-23）：FIS Fidelity(79.0分)、CTVA Corteva,(78.6分)、TECK Teck Res(77.5分)\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 150
+}
