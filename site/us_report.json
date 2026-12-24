@@ -7,7 +7,7 @@
     "us"
   ],
   "detail_url": "",
-  "generated_at": "2026-12-24T12:02:40.383644+00:00",
+  "generated_at": "2026-12-24T12:14:31.957160+00:00",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
     "blue_chip_income": "蓝筹收益质量",
@@ -19,7 +19,7 @@
     "oversold_reversal": "超跌反转",
     "quality_value": "稳健价值",
     "shrink_pullback": "缩量回踩",
-    "us_momentum_quality": "美股趋势质量",
+    "us_momentum_quality": "US Momentum Quality",
     "volume_breakout": "放量突破"
   },
   "market_sections": [
@@ -132,7 +132,7 @@
         {
           "run_id": "0d2fdb03ad1f",
           "strategy": "us_momentum_quality",
-          "display_name": "美股趋势质量",
+          "display_name": "US Momentum Quality",
           "market": "us",
           "track": "rules",
           "llm_ranked": false,
@@ -275,7 +275,7 @@
             "us_momentum_quality"
           ],
           "strategy_display_names": [
-            "美股趋势质量"
+            "US Momentum Quality"
           ],
           "avg_final_score": 77.52,
           "price": 48.67,
@@ -329,7 +329,7 @@
             "us_momentum_quality"
           ],
           "strategy_display_names": [
-            "美股趋势质量"
+            "US Momentum Quality"
           ],
           "avg_final_score": 76.31,
           "price": 49.95,
@@ -342,11 +342,42 @@
     }
   ],
   "market_news": {
-    "items": [],
-    "sources": [],
+    "items": [
+      {
+        "title": "[Replay] 12/18 (Fri) U.S. Stock Market Real-Time Closing Report | Nasdaq, S&P 500, Top 30 Market Cap",
+        "summary": "# [Replay] 12/18 (Fri) U.S. Stock Market Real-Time Closing Report / Nasdaq, S&P 500, Top 30 Market Cap ## Transcript 안녕…",
+        "published_at": "Sat, 19 Dec 2026",
+        "source": "Tavily",
+        "category": "市场要闻"
+      },
+      {
+        "title": "Stock Market Today: S&P 500 Climbs 3.19% to Close at 7,196.60 | Flash Finance US",
+        "summary": "# Stock Market Today: S&P 500 Climbs 3.19% to Close at 7,196.60 The S&P 500 climbed 3.19% to 7,196.60 as all 11 sectors…",
+        "published_at": "Thu, 17 Dec 2026",
+        "source": "Tavily",
+        "category": "市场要闻"
+      },
+      {
+        "title": "Stock Market Today, Dec. 17, 2026: Nvidia Jumps 11.8% as the S&P 500 Rises 3.19% and the Dow Reclaims Its 202…",
+        "summary": "# Stock Market Today, Dec. 17, 2026: Nvidia Jumps 11.8% as the S&P 500 Rises 3.19% and the Dow Reclaims Its 2026 Gain D…",
+        "published_at": "Thu, 17 Dec 2026",
+        "source": "Tavily",
+        "category": "市场要闻"
+      },
+      {
+        "title": "Stock Market Close Today | Top Gainers & Losers — Dec 18, 2026",
+        "summary": "# Stock Market Close Today / Top Gainers & Losers — Dec 18, 2026 Wall Street closed higher for a third straight day on…",
+        "published_at": "Fri, 18 Dec 2026",
+        "source": "Tavily",
+        "category": "市场要闻"
+      }
+    ],
+    "sources": [
+      "Tavily"
+    ],
     "errors": []
   },
   "degradation": [],
-  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-23)｜美股**\n- **美股**（2 组策略 · 2026-12-23）：FIS Fidelity(79.0分)、CTVA Corteva,(78.6分)、TECK Teck Res(77.5分)\n注：量化形态观测与回测基准，非投资建议。",
-  "im_card_chars": 150
+  "im_card_markdown": "**AlphaSift 全球市场盘后精选 (2026-12-23)｜美股**\n- **美股**（2 组策略 · 2026-12-23）：FIS Fidelity(79.0分)、CTVA Corteva,(78.6分)、TECK Teck Res(77.5分)\n**市场快讯**：[Replay] 12/18 (Fri) U.S. Stock Market Real-Time Closin\n注：量化形态观测与回测基准，非投资建议。",
+  "im_card_chars": 215
 }

@@ -1,5 +1,5 @@
 {
- "evaluated_at": "2026-12-24T12:02:36+00:00",
+ "evaluated_at": "2026-12-24T12:14:29+00:00",
  "entry_mode_switch_date": "2026-11-21",
  "windows": [
   5,
@@ -8,7 +8,7 @@
  ],
  "runs": {
   "3283b9e6ac6a": {
-   "evaluated_at": "2026-12-24T12:02:36+00:00",
+   "evaluated_at": "2026-12-24T12:14:29+00:00",
    "final": false,
    "windows": {
     "5": {
@@ -119,7 +119,7 @@
    }
   },
   "0d2fdb03ad1f": {
-   "evaluated_at": "2026-12-24T12:02:36+00:00",
+   "evaluated_at": "2026-12-24T12:14:29+00:00",
    "final": false,
    "windows": {
     "5": {
