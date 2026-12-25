@@ -1,0 +1,872 @@
+{
+  "strategy": "quality_value",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "value",
+  "snapshot_count": 5578,
+  "after_filter_count": 44,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "601000",
+      "name": "唐山港",
+      "final_score": 81.2293,
+      "screen_score": 77.3821928,
+      "llm_score": 78.0,
+      "ranking_reason": "价投与动量双强、RSI中性不易透支，情报干净优于同类。",
+      "risk_summary": "新闻提到收盘创历史新高，存在追高回撤风险。",
+      "price": 5.42,
+      "change_pct": 2.26,
+      "amount": 264408280.0,
+      "total_mv": 32118533088.0,
+      "turnover_rate": 0.83,
+      "volume_ratio": 1.4,
+      "pe_ratio": 15.24170919,
+      "pb_ratio": 1.47215673,
+      "industry": "港口航运",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 23.4624,
+      "signal_score": 94.2118,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": 1.1194,
+      "range_20d_pct": 8.982,
+      "volume_ratio_20d": 1.0861,
+      "body_pct": 2.2641,
+      "pullback_to_ma20_pct": 4.4115,
+      "consolidation_days_20d": 20,
+      "volatility_20d_pct": 23.0881,
+      "max_drawdown_20d_pct": -4.1588,
+      "atr_20_pct": 2.7491,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 85.2898,
+        "liquidity": 70.4545,
+        "momentum": 82.391,
+        "reversal": 21.54,
+        "activity": 81.613,
+        "stability": 76.5254,
+        "size": 79.5455,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.72,
+      "llm_sector": "港口航运",
+      "llm_theme": "港口稳健景气",
+      "llm_tags": [
+        "价值",
+        "防守",
+        "趋势",
+        "sector:港口航运",
+        "theme:港口稳健景气",
+        "style_fit:高价值低过热，匹配稳健策略。"
+      ],
+      "llm_catalysts": [
+        "港口吞吐量数据",
+        "稳定分红预期"
+      ],
+      "llm_risks": [
+        "股价近新高"
+      ],
+      "llm_thesis": "估值因子85.3且量价温和，无负面公告线索。",
+      "llm_style_fit": "高价值低过热，匹配稳健策略。",
+      "llm_watch_items": [
+        "吞吐量环比",
+        "资金流是否转暖"
+      ],
+      "llm_invalidators": [
+        "放量滞涨并跌破均线"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "股价近新高"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、capital_confirmed；风险: 股价近新高"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 4.8
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "股价近新高"
+          ],
+          "tags": [
+            "value_quality",
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 2,
+      "code": "600801",
+      "name": "华新建材",
+      "final_score": 73.1974,
+      "screen_score": 73.82901958727274,
+      "llm_score": 72.0,
+      "ranking_reason": "并购推进提供成长线索，但4%单日涨幅偏热。",
+      "risk_summary": "RSI超买叠加海外并购整合与汇率不确定性。",
+      "price": 29.31,
+      "change_pct": 4.12,
+      "amount": 336561161.0,
+      "total_mv": 60935362472.0,
+      "turnover_rate": 0.86,
+      "volume_ratio": 1.63,
+      "pe_ratio": 16.57741541,
+      "pb_ratio": 1.77502858,
+      "industry": "水泥",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 25.8847,
+      "signal_score": 89.0596,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": 2.3394,
+      "range_20d_pct": 21.0571,
+      "volume_ratio_20d": 1.3117,
+      "body_pct": 4.7534,
+      "pullback_to_ma20_pct": 8.6977,
+      "consolidation_days_20d": 13,
+      "volatility_20d_pct": 36.023,
+      "max_drawdown_20d_pct": -7.5245,
+      "atr_20_pct": 3.3587,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 73.858,
+        "liquidity": 79.5455,
+        "momentum": 79.1025,
+        "reversal": 5.0,
+        "activity": 80.6774,
+        "stability": 70.3272,
+        "size": 100.0,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.66,
+      "llm_sector": "水泥",
+      "llm_theme": "海外并购扩张",
+      "llm_tags": [
+        "事件",
+        "价值",
+        "趋势",
+        "sector:水泥",
+        "theme:海外并购扩张",
+        "style_fit:题材与估值居中，需等回调。"
+      ],
+      "llm_catalysts": [
+        "并购交割进展",
+        "水泥需求季节性回升"
+      ],
+      "llm_risks": [
+        "超买",
+        "海外整合风险"
+      ],
+      "llm_thesis": "巴西CSN水泥股权进展，市值容量满分且量比1.63。",
+      "llm_style_fit": "题材与估值居中，需等回调。",
+      "llm_watch_items": [
+        "并购审批与交割",
+        "吨毛利变化"
+      ],
+      "llm_invalidators": [
+        "并购溢价过高或延期"
+      ],
+      "risk_score": 32.5,
+      "risk_level": "low",
+      "risk_penalty": 3.9,
+      "risk_flags": [
+        "rsi_overbought",
+        "超买",
+        "海外整合风险"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: value_quality、capital_confirmed；风险: 超买、海外整合风险"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 4.0
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "超买",
+            "海外整合风险"
+          ],
+          "tags": [
+            "value_quality",
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "value_quality",
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 3,
+      "code": "600256",
+      "name": "广汇能源",
+      "final_score": 69.9603,
+      "screen_score": 79.76711822363636,
+      "llm_score": 62.0,
+      "ranking_reason": "体量最大且流动性最佳，但60日涨21.7%已偏高。",
+      "risk_summary": "RSI超买、20日振幅35%，担保实施公告需持续跟踪。",
+      "price": 8.09,
+      "change_pct": -0.61,
+      "amount": 948422663.0,
+      "total_mv": 51711303979.0,
+      "turnover_rate": 1.82,
+      "volume_ratio": 0.91,
+      "pe_ratio": 16.64705164,
+      "pb_ratio": 1.95358375,
+      "industry": "煤炭",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 21.682,
+      "signal_score": 87.5887,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "bullish",
+      "rsi_status": "overbought",
+      "breakout_20d_pct": -1.9065,
+      "range_20d_pct": 35.0418,
+      "volume_ratio_20d": 0.9131,
+      "body_pct": -1.9394,
+      "pullback_to_ma20_pct": 12.3128,
+      "consolidation_days_20d": 6,
+      "volatility_20d_pct": 34.6256,
+      "max_drawdown_20d_pct": -3.7425,
+      "atr_20_pct": 2.9815,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 69.9773,
+        "liquidity": 100.0,
+        "momentum": 76.0378,
+        "reversal": 54.93,
+        "activity": 82.9536,
+        "stability": 80.6806,
+        "size": 97.7273,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.58,
+      "llm_sector": "煤炭",
+      "llm_theme": "能源资源",
+      "llm_tags": [
+        "价值",
+        "流动性",
+        "sector:煤炭",
+        "theme:能源资源",
+        "style_fit:体量充足但位置偏高。"
+      ],
+      "llm_catalysts": [
+        "煤炭价格",
+        "能源资金流入"
+      ],
+      "llm_risks": [
+        "超买",
+        "担保敞口"
+      ],
+      "llm_thesis": "流动性满分、PE16.6，行业资金净流入线索。",
+      "llm_style_fit": "体量充足但位置偏高。",
+      "llm_watch_items": [
+        "煤价走势",
+        "担保余额变化"
+      ],
+      "llm_invalidators": [
+        "大宗商品走弱且担保风险扩大"
+      ],
+      "risk_score": 32.5,
+      "risk_level": "low",
+      "risk_penalty": 3.9,
+      "risk_flags": [
+        "rsi_overbought",
+        "超买",
+        "担保敞口"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: capital_confirmed；风险: 超买、担保敞口"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 1.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "超买",
+            "担保敞口"
+          ],
+          "tags": [
+            "capital_confirmed"
+          ]
+        }
+      },
+      "post_analysis_tags": [
+        "capital_confirmed"
+      ],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 4,
+      "code": "600312",
+      "name": "平高电气",
+      "final_score": 67.911,
+      "screen_score": 68.8516789,
+      "llm_score": 69.0,
+      "ranking_reason": "指标中性且波动收敛，但估值因子43.9偏低。",
+      "risk_summary": "PE23.6偏高、主题热度中性，缺乏明确催化。",
+      "price": 23.81,
+      "change_pct": -0.17,
+      "amount": 317591467.0,
+      "total_mv": 32308296367.0,
+      "turnover_rate": 0.97,
+      "volume_ratio": 0.87,
+      "pe_ratio": 23.60443815,
+      "pb_ratio": 2.70236773,
+      "industry": "输变电设备",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 27.2297,
+      "signal_score": 83.5304,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "neutral",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": -7.8204,
+      "range_20d_pct": 17.4625,
+      "volume_ratio_20d": 0.5713,
+      "body_pct": -0.5846,
+      "pullback_to_ma20_pct": 0.1493,
+      "consolidation_days_20d": 12,
+      "volatility_20d_pct": 26.3779,
+      "max_drawdown_20d_pct": -6.075,
+      "atr_20_pct": 3.6917,
+      "daily_quality_score": 100.0,
+      "daily_quality_flags": "",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 43.892,
+        "liquidity": 77.2727,
+        "momentum": 70.819,
+        "reversal": 63.21,
+        "activity": 79.7121,
+        "stability": 81.5136,
+        "size": 81.8182,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.64,
+      "llm_sector": "输变电设备",
+      "llm_theme": "电网投资",
+      "llm_tags": [
+        "防守",
+        "趋势",
+        "sector:输变电设备",
+        "theme:电网投资",
+        "style_fit:稳健但估值瑕疵，中等匹配。"
+      ],
+      "llm_catalysts": [
+        "电网招标",
+        "特高压订单"
+      ],
+      "llm_risks": [
+        "估值偏高"
+      ],
+      "llm_thesis": "稳定性81.5、近均线企稳，缩量回撤后蓄势。",
+      "llm_style_fit": "稳健但估值瑕疵，中等匹配。",
+      "llm_watch_items": [
+        "中标公告",
+        "量能是否放大"
+      ],
+      "llm_invalidators": [
+        "订单不及预期致估值下杀"
+      ],
+      "risk_score": 10.0,
+      "risk_level": "low",
+      "risk_penalty": 1.2,
+      "risk_flags": [
+        "估值偏高"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 估值偏高"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 0.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "估值偏高"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    },
+    {
+      "rank": 5,
+      "code": "000729",
+      "name": "燕京啤酒",
+      "final_score": 67.4408,
+      "screen_score": 67.73467258727274,
+      "llm_score": 77.0,
+      "ranking_reason": "回购增持类干净催化，回撤至均线附近且无过热读数。",
+      "risk_summary": "增持仅为期限过半进展，后续执行力度不确定。",
+      "price": 12.56,
+      "change_pct": 1.13,
+      "amount": 251430520.86,
+      "total_mv": 35400854123.0,
+      "turnover_rate": 0.8,
+      "volume_ratio": 1.07,
+      "pe_ratio": 17.3266966,
+      "pb_ratio": 2.0761099,
+      "industry": "饮料",
+      "concepts": "",
+      "industry_rank": null,
+      "industry_change_pct": null,
+      "industry_heat_score": null,
+      "concept_heat_score": null,
+      "board_heat_score": null,
+      "board_heat_latest_score": null,
+      "board_heat_trend_score": null,
+      "board_heat_persistence_score": null,
+      "board_heat_cooling_score": null,
+      "board_heat_observations": null,
+      "board_heat_state": "",
+      "board_heat_summary": "",
+      "change_60d": 17.535,
+      "signal_score": 80.1372,
+      "ma_bullish": true,
+      "price_above_ma20": true,
+      "macd_status": "neutral",
+      "rsi_status": "neutral",
+      "breakout_20d_pct": -5.4928,
+      "range_20d_pct": 20.2715,
+      "volume_ratio_20d": 0.7038,
+      "body_pct": 3.1199,
+      "pullback_to_ma20_pct": 2.5097,
+      "consolidation_days_20d": 13,
+      "volatility_20d_pct": 34.8396,
+      "max_drawdown_20d_pct": -6.6412,
+      "atr_20_pct": 3.1449,
+      "daily_quality_score": 70.0,
+      "daily_quality_flags": "invalid_ohlc",
+      "daily_source": "pack",
+      "factor_scores": {
+        "value": 65.4943,
+        "liquidity": 63.6364,
+        "momentum": 69.1324,
+        "reversal": 45.27,
+        "activity": 80.0076,
+        "stability": 66.7265,
+        "size": 86.3636,
+        "theme_heat": 50.0,
+        "topic_alignment": 50.0
+      },
+      "llm_confidence": 0.7,
+      "llm_sector": "饮料",
+      "llm_theme": "啤酒增持催化",
+      "llm_tags": [
+        "事件",
+        "价值",
+        "防守",
+        "sector:饮料",
+        "theme:啤酒增持催化",
+        "style_fit:事件+估值兼顾，适合风格。"
+      ],
+      "llm_catalysts": [
+        "增持继续实施",
+        "旺季销量修复"
+      ],
+      "llm_risks": [
+        "消费需求波动"
+      ],
+      "llm_thesis": "一致行动人增持进展公告，PE17倍、指标中性。",
+      "llm_style_fit": "事件+估值兼顾，适合风格。",
+      "llm_watch_items": [
+        "增持完成比例",
+        "吨酒价与成本"
+      ],
+      "llm_invalidators": [
+        "增持终止或业绩走弱"
+      ],
+      "risk_score": 35.0,
+      "risk_level": "medium",
+      "risk_penalty": 4.2,
+      "risk_flags": [
+        "bad_daily_quality_flags",
+        "消费需求波动"
+      ],
+      "excluded_by_risk": false,
+      "portfolio_penalty": 0.0,
+      "portfolio_flags": [],
+      "post_analysis_status": {
+        "scorecard": "completed"
+      },
+      "post_analysis_summaries": {
+        "scorecard": "本地后置评分: 未发现额外加分项；风险: 消费需求波动"
+      },
+      "post_analysis_score_deltas": {
+        "scorecard": 0.2
+      },
+      "post_analysis_results": {
+        "scorecard": {
+          "risk_flags": [
+            "消费需求波动"
+          ],
+          "tags": []
+        }
+      },
+      "post_analysis_tags": [],
+      "dsa_context": {},
+      "dsa_news": [],
+      "dsa_analysis_summary": "",
+      "deep_analysis_status": "not_requested",
+      "deep_analysis_query_id": "",
+      "deep_analysis_summary": "",
+      "deep_analysis_error": "",
+      "deep_analysis_result": null,
+      "deep_analysis_signal_score": null,
+      "deep_analysis_sentiment_score": null,
+      "deep_analysis_operation_advice": "",
+      "deep_analysis_trend_prediction": "",
+      "deep_analysis_risk_flags": [],
+      "topic_alignment_status": "unassessed",
+      "topic_alignment_role": "none",
+      "topic_alignment_reason": "缺少题材或热点路线标签，无法评估对齐",
+      "matched_topics": [],
+      "unmatched_topics": []
+    }
+  ],
+  "run_id": "67126e852737-ai",
+  "track": "ai",
+  "llm_ranked": true,
+  "llm_market_view": "全市场普跌而候选池偏强，池内缩量活跃、主题热度中性，适合稳健基本面相对排序而非追高。",
+  "llm_selection_logic": "优先情报干净与增持/重回报催化，其次估值与流动性稳健，再排高位超买与监管/质押红旗。",
+  "llm_portfolio_risk": "候选普遍资金流冷却且量比<2，存在同向缩量回撤与周期股估值受压的共同风险。",
+  "llm_coverage": 1.0,
+  "llm_parse_errors": [],
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: 300428 announcement: Expecting value: line 1 column 1 (char 0) | 002603 announcement: Expecting value: line 1 column 1 (char 0) | fund_flow: provider cooldown active (skipped 15 candidates)",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=1/1 announcements=13/13"
+  ],
+  "snapshot_source": "em_datacenter",
+  "source_errors": [],
+  "deep_analysis_requested": false,
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "daily_enriched": true,
+  "daily_enrich_count": 177,
+  "risk_enabled": true,
+  "portfolio_diversity_enabled": true,
+  "portfolio_concentration_notes": [
+    "Portfolio concentration bucket=基建航运: penalized=1, codes=600428:港口航运(-4.5)",
+    "Portfolio concentration bucket=消费: penalized=1, codes=000921:白色家电(-4.5)",
+    "Portfolio hard cap bucket=基建航运: max=1, deferred=600428",
+    "Portfolio hard cap bucket=消费: max=1, deferred=000921"
+  ],
+  "saved_path": "track/data/runs/67126e852737-ai.json",
+  "created_at": "2026-12-25T11:22:16.656299+00:00",
+  "portfolio_topic_exposure": {
+    "周期资源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600256"
+      ],
+      "overconcentrated": false
+    },
+    "基建航运": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "601000"
+      ],
+      "overconcentrated": false
+    },
+    "新能源": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600312"
+      ],
+      "overconcentrated": false
+    },
+    "水泥": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "600801"
+      ],
+      "overconcentrated": false
+    },
+    "饮料": {
+      "count": 1,
+      "share_pct": 20.0,
+      "codes": [
+        "000729"
+      ],
+      "overconcentrated": false
+    }
+  },
+  "overconcentrated_topics": [],
+  "replacement_candidates": [
+    {
+      "code": "300146",
+      "name": "汤臣倍健",
+      "bucket": "消费",
+      "sector": "食品",
+      "final_score": 64.8403
+    },
+    {
+      "code": "600320",
+      "name": "振华重工",
+      "bucket": "通用设备",
+      "sector": "通用设备",
+      "final_score": 64.7413
+    },
+    {
+      "code": "600210",
+      "name": "紫江企业",
+      "bucket": "造纸印刷",
+      "sector": "造纸印刷",
+      "final_score": 63.5724
+    },
+    {
+      "code": "601330",
+      "name": "绿色动力",
+      "bucket": "公用事业",
+      "sector": "环保",
+      "final_score": 63.1767
+    },
+    {
+      "code": "688169",
+      "name": "石头科技",
+      "bucket": "机器人",
+      "sector": "机器人",
+      "final_score": 62.4276
+    }
+  ],
+  "daily_source_counts": {
+    "pack": 177
+  },
+  "daily_quality_flag_counts": {
+    "invalid_ohlc": 14
+  },
+  "risk_control": {
+    "rank_weight": 0.4,
+    "candidate_count": 15,
+    "context_count": 15,
+    "flagged_codes": [
+      "603766"
+    ],
+    "rules_codes": [
+      "600256",
+      "601000",
+      "600801",
+      "688169",
+      "600312"
+    ],
+    "picks": [
+      {
+        "code": "600256",
+        "name": "广汇能源",
+        "price": 8.09,
+        "screen_score": 79.76711822363636,
+        "final_score": 78.2671,
+        "rank": 1
+      },
+      {
+        "code": "601000",
+        "name": "唐山港",
+        "price": 5.42,
+        "screen_score": 77.3821928,
+        "final_score": 77.3822,
+        "rank": 2
+      },
+      {
+        "code": "600801",
+        "name": "华新建材",
+        "price": 29.31,
+        "screen_score": 73.82901958727274,
+        "final_score": 72.329,
+        "rank": 3
+      },
+      {
+        "code": "688169",
+        "name": "石头科技",
+        "price": 163.31,
+        "screen_score": 69.37925037818181,
+        "final_score": 69.3793,
+        "rank": 4
+      },
+      {
+        "code": "600312",
+        "name": "平高电气",
+        "price": 23.81,
+        "screen_score": 68.8516789,
+        "final_score": 68.8517,
+        "rank": 5
+      }
+    ]
+  }
+}
