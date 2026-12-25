@@ -7,7 +7,7 @@
     "us"
   ],
   "detail_url": "",
-  "generated_at": "2026-12-24T23:14:45.528351+00:00",
+  "generated_at": "2026-12-25T23:05:37.614475+00:00",
   "strategy_display_names": {
     "balanced_alpha": "均衡多因子",
     "blue_chip_income": "蓝筹收益质量",
@@ -353,9 +353,16 @@
         "category": "市场要闻"
       },
       {
-        "title": "Stock Market Close Today | Top Gainers & Losers — Dec 18, 2026",
-        "summary": "# Stock Market Close Today / Top Gainers & Losers — Dec 18, 2026 Wall Street closed higher for a third straight day on…",
-        "published_at": "Fri, 18 Dec 2026",
+        "title": "Stock Market Today: December 23, 2026 | TheStreet Pro",
+        "summary": "# S&P 500 Closes at Its Highest Since Dec. 3 as Every Sector Rises and a China Trade Truce Gives a Late Lift Back in th…",
+        "published_at": "Wed, 23 Dec 2026",
+        "source": "Tavily",
+        "category": "市场要闻"
+      },
+      {
+        "title": "US stocks close trading session higher — Ajel News",
+        "summary": "# US stocks close trading session higher Wall Street's main indexes closed higher at the end of trading today. The S&P…",
+        "published_at": "Mon, 21 Dec 2026",
         "source": "Tavily",
         "category": "市场要闻"
       },
@@ -363,13 +370,6 @@
         "title": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today | Kiplinger",
         "summary": "# Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today ## Sign up for Kiplinger’s Free Newsletters B…",
         "published_at": "Mon, 21 Dec 2026",
-        "source": "Tavily",
-        "category": "市场要闻"
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Plus – Micron-Aktie verliert",
-        "summary": "# Dow, S&P 500, Nasdaq: US-Börsen schließen im Plus – Micron-Aktie verliert - Der Dow-Jones-Index der Standardwerte sch…",
-        "published_at": "Fri, 18 Dec 2026",
         "source": "Tavily",
         "category": "市场要闻"
       }
