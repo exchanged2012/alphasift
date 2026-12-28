@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "run_id": "1c9c965e971d-ai",
+  "strategy": "quality_value",
+  "market": "cn",
+  "strategy_version": "1.2",
+  "strategy_category": "value",
+  "created_at": "2026-12-28T11:27:56.974586+00:00",
+  "picks": 5,
+  "snapshot_count": 5576,
+  "after_filter_count": 51,
+  "snapshot_source": "em_datacenter",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 3,
+  "degradation": [
+    "Candidate context collected rows=15",
+    "Candidate context row errors: 600428 announcement: Expecting value: line 1 column 1 (char 0) | 601156 announcement: cached error (retry deferred) | 688187 announcement: Expecting value: line 1 column 1 (char 0) | 000951 announcement: Expecting value: line 1 column 1 (char 0) | 601900 announcement: cached error (retry deferred) | +6 more",
+    "LLM context truncated: trimmed=candidate_collected_context collected codes=15/15 pool=15 flags=0/0 announcements=5/5"
+  ],
+  "llm_ranked": true,
+  "llm_coverage": 1.0,
+  "daily_enriched": true,
+  "daily_enrich_count": 252,
+  "daily_source_counts": {
+    "pack": 252
+  },
+  "daily_quality_flag_counts": {
+    "invalid_ohlc": 13
+  },
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/1c9c965e971d-ai.json",
+  "report_path": "track/data/runs/1c9c965e971d-ai.md"
+}
